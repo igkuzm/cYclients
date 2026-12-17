@@ -1,4 +1,7 @@
+#if _MSC_VER
 #include "StdAfx.h"
+#endif
+#include "src/stb_ds.h"
 #include "cYclients.h"
 #include <stdio.h>
 #include <string.h>
